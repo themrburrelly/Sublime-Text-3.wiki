@@ -1,0 +1,1 @@
+http://blog.jonalvarezz.com/configurar-una-terminal-hermosa-con-iterm2/
